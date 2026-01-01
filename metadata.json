@@ -1,0 +1,8 @@
+
+{
+  "name": "Bill It",
+  "description": "A sophisticated mobile-first billing manager with AI-powered branding, automated summaries, and seamless sharing capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

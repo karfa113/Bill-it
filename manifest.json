@@ -1,0 +1,19 @@
+
+{
+  "short_name": "Bill It",
+  "name": "Bill It: Instant Professional Billing",
+  "description": "Professional mobile billing and expense manager.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/10342/10342254.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4f46e5",
+  "background_color": "#f9fafb",
+  "orientation": "portrait"
+}
